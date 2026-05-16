@@ -1,0 +1,708 @@
+<?xml version="1.0"?>
+<AlteryxDocument yxmdVer="2025.2" RunE2="T">
+  <Nodes>
+    <Node ToolID="1">
+      <GuiSettings Plugin="AlteryxGuiToolkit.ControlContainer.ControlContainer">
+        <Position x="29" y="12" width="349" height="221" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Caption><![CDATA[carga de Fabricas
+]]></Caption>
+          <Style TextColor="#314c4a" FillColor="#ecf2f2" BorderColor="#314c4a" Transparency="25" Margin="25" />
+          <Disabled value="True" />
+          <SuppressErrorsDesignTime>Error</SuppressErrorsDesignTime>
+          <SuppressErrorsRunTime>Error</SuppressErrorsRunTime>
+          <Folded value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText><![CDATA[carga de Fabricas
+]]></AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <ChildNodes>
+        <Node ToolID="2">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+            <Position x="54" y="77" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Passwords />
+              <File OutputFileName="" RecordLimit="" SearchSubDirs="False" FileFormat="0">C:\Users\Mayke Honorato Mazon\Documents\Curso\Altery automação e analise de processos de dados\Alteryx_Download\Alteryx_Download\DATA\EMPRESA.CSV</File>
+              <FormatSpecificOptions>
+                <CodePage>28591</CodePage>
+                <Delimeter>;</Delimeter>
+                <IgnoreErrors>False</IgnoreErrors>
+                <FieldLen>254</FieldLen>
+                <AllowShareWrite>False</AllowShareWrite>
+                <HeaderRow>True</HeaderRow>
+                <IgnoreQuotes>DoubleQuotes</IgnoreQuotes>
+                <ImportLine>1</ImportLine>
+              </FormatSpecificOptions>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>EMPRESA.CSV</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <Dependencies>
+              <Implicit />
+            </Dependencies>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="LOJA" size="254" source="File: C:\Users\Mayke Honorato Mazon\Documents\Curso\Altery automação e analise de processos de dados\Alteryx_Download\Alteryx_Download\DATA\EMPRESA.CSV" type="V_String" />
+                <Field name="NOME_LOJA" size="254" source="File: C:\Users\Mayke Honorato Mazon\Documents\Curso\Altery automação e analise de processos de dados\Alteryx_Download\Alteryx_Download\DATA\EMPRESA.CSV" type="V_String" />
+                <Field name="EMPRESA" size="254" source="File: C:\Users\Mayke Honorato Mazon\Documents\Curso\Altery automação e analise de processos de dados\Alteryx_Download\Alteryx_Download\DATA\EMPRESA.CSV" type="V_String" />
+                <Field name="CNPJ" size="254" source="File: C:\Users\Mayke Honorato Mazon\Documents\Curso\Altery automação e analise de processos de dados\Alteryx_Download\Alteryx_Download\DATA\EMPRESA.CSV" type="V_String" />
+                <Field name="TAMANHO" size="254" source="File: C:\Users\Mayke Honorato Mazon\Documents\Curso\Altery automação e analise de processos de dados\Alteryx_Download\Alteryx_Download\DATA\EMPRESA.CSV" type="V_String" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+        </Node>
+        <Node ToolID="3">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+            <Position x="174" y="78" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <TempFile>C:\Users\MAYKEH~1\AppData\Local\Temp\Alteryx\Engine_10124_a6eff7620c344facb5b20d9c9337f1a6_\Engine_10124_37cb7a708f7d422c81242ba7a056572b~.yxdb</TempFile>
+              <TempFileDataProfiling />
+              <Layout>
+                <ViewMode>Single</ViewMode>
+                <ViewSize value="100" />
+                <View1>
+                  <DefaultTab>Perfil</DefaultTab>
+                  <Hints>
+                    <Table />
+                  </Hints>
+                </View1>
+                <View2 />
+              </Layout>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+        </Node>
+        <Node ToolID="4">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+            <Position x="150" y="138" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="LOJA" selected="True" rename="cod_loja" size="25" />
+                <SelectField field="NOME_LOJA" selected="True" rename="nome_loja" size="50" />
+                <SelectField field="EMPRESA" selected="True" rename="nome_empresa" size="50" />
+                <SelectField field="CNPJ" selected="True" rename="cod_empresa" size="25" />
+                <SelectField field="TAMANHO" selected="True" rename="tamanho" type="Int32" size="4" />
+                <SelectField field="*Unknown" selected="False" />
+              </SelectFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+        </Node>
+        <Node ToolID="5">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+            <Position x="282" y="150" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <TempFile>C:\Users\MAYKEH~1\AppData\Local\Temp\Alteryx\Engine_10124_a6eff7620c344facb5b20d9c9337f1a6_\Engine_10124_890653bb284c4af29d95dbcf649b7957~.yxdb</TempFile>
+              <TempFileDataProfiling />
+              <Layout>
+                <ViewMode>Single</ViewMode>
+                <ViewSize value="100" />
+                <View1>
+                  <DefaultTab>Perfil</DefaultTab>
+                  <Hints>
+                    <Table />
+                  </Hints>
+                </View1>
+                <View2 />
+              </Layout>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+        </Node>
+        <Node ToolID="7">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileOutput.DbFileOutput">
+            <Position x="294" y="90" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <File MaxRecords="" FileFormat="18">odb:Provider=SQLOLEDB.1;Password=__EncPwd1__;Persist Security Info=True;User ID=mayke honorato;Initial Catalog=SucosSupreme;Data Source=MAYKEHONORATO\SQLEXPRESS;Use Procedure for Prepare=1;Auto Translate=True;Packet Size=4096;Workstation ID=MAYKEHONORATO;Use Encryption for Data=False;Tag with column collation when possible=False|||tbl_fabricas</File>
+              <Passwords>4E9A8BB72A1A37C09AEAB55C1ED1E49170F18D370</Passwords>
+              <Disable>False</Disable>
+              <FormatSpecificOptions>
+                <TransactionSize>0</TransactionSize>
+                <IgnoreDropTableSQLErrors>False</IgnoreDropTableSQLErrors>
+                <PostSQL />
+                <TableStyle>Quoted</TableStyle>
+                <AppendMap>
+                  <AppendMapping mode="ByName" />
+                </AppendMap>
+                <PreSQL />
+                <TransactionMessages>False</TransactionMessages>
+                <OutputOption>Upsert</OutputOption>
+              </FormatSpecificOptions>
+              <MultiFile value="False" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>Source=MAYKEHONORATO\SQLEXPRESS
+Catalog=SucosSupreme
+Query=tbl_fabricas</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileOutput" />
+        </Node>
+      </ChildNodes>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxCtrlContainer" />
+    </Node>
+    <Node ToolID="8">
+      <GuiSettings Plugin="AlteryxGuiToolkit.ControlContainer.ControlContainer">
+        <Position x="413" y="37" width="601" height="317" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Caption><![CDATA[Carga de Clientes
+]]></Caption>
+          <Style TextColor="#314c4a" FillColor="#ecf2f2" BorderColor="#314c4a" Transparency="25" Margin="25" />
+          <Disabled value="False" />
+          <SuppressErrorsDesignTime>Error</SuppressErrorsDesignTime>
+          <SuppressErrorsRunTime>Error</SuppressErrorsRunTime>
+          <Folded value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText><![CDATA[Carga de Clientes
+]]></AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <ChildNodes>
+        <Node ToolID="9">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+            <Position x="438" y="126" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Passwords />
+              <File OutputFileName="" RecordLimit="" SearchSubDirs="False" FileFormat="25">C:\Users\Mayke Honorato Mazon\Documents\Curso\Altery automação e analise de processos de dados\Alteryx_Download\Alteryx_Download\DATA\CADASTRO DE CLIENTES.xlsx|||`CLIENTES$`</File>
+              <FormatSpecificOptions>
+                <FirstRowData>False</FirstRowData>
+                <ImportLine>1</ImportLine>
+              </FormatSpecificOptions>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>CADASTRO DE CLIENTES.xlsx
+Query=`CLIENTES$`</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <Dependencies>
+              <Implicit />
+            </Dependencies>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="ID_CLIENTE" source="File: C:\Users\Mayke Honorato Mazon\Documents\Curso\Altery automação e analise de processos de dados\Alteryx_Download\Alteryx_Download\DATA\CADASTRO DE CLIENTES.xlsx|||`CLIENTES$`" type="Double" />
+                <Field name="CLIENTE" size="255" source="File: C:\Users\Mayke Honorato Mazon\Documents\Curso\Altery automação e analise de processos de dados\Alteryx_Download\Alteryx_Download\DATA\CADASTRO DE CLIENTES.xlsx|||`CLIENTES$`" type="V_String" />
+                <Field name="ENDERECO" size="255" source="File: C:\Users\Mayke Honorato Mazon\Documents\Curso\Altery automação e analise de processos de dados\Alteryx_Download\Alteryx_Download\DATA\CADASTRO DE CLIENTES.xlsx|||`CLIENTES$`" type="V_String" />
+                <Field name="VENDEDOR" source="File: C:\Users\Mayke Honorato Mazon\Documents\Curso\Altery automação e analise de processos de dados\Alteryx_Download\Alteryx_Download\DATA\CADASTRO DE CLIENTES.xlsx|||`CLIENTES$`" type="Double" />
+                <Field name="NOME VENDEDOR" size="255" source="File: C:\Users\Mayke Honorato Mazon\Documents\Curso\Altery automação e analise de processos de dados\Alteryx_Download\Alteryx_Download\DATA\CADASTRO DE CLIENTES.xlsx|||`CLIENTES$`" type="V_String" />
+                <Field name="SEGMENTO" size="255" source="File: C:\Users\Mayke Honorato Mazon\Documents\Curso\Altery automação e analise de processos de dados\Alteryx_Download\Alteryx_Download\DATA\CADASTRO DE CLIENTES.xlsx|||`CLIENTES$`" type="V_String" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+        </Node>
+        <Node ToolID="10">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+            <Position x="546" y="138" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="ID_CLIENTE" selected="True" type="V_String" size="20" />
+                <SelectField field="CLIENTE" selected="True" size="100" />
+                <SelectField field="ENDERECO" selected="True" size="200" />
+                <SelectField field="SEGMENTO" selected="True" size="100" />
+                <SelectField field="*Unknown" selected="False" />
+              </SelectFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+        </Node>
+        <Node ToolID="12">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.TextToColumns.TextToColumns">
+            <Position x="642" y="138" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Field>ENDERECO</Field>
+              <ErrorHandling>Last</ErrorHandling>
+              <RootName>ENDERECO</RootName>
+              <Delimeters value="-" />
+              <NumFields value="3" />
+              <Mode value="Columns" />
+              <Flags value="0" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxTextToColumns" />
+        </Node>
+        <Node ToolID="13">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.DataCleansePro.DataCleansePro">
+            <Position x="750" y="126" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <RemoveNullRows value="False" />
+              <RemoveNullColumns value="False" />
+              <RemoveTabsLineBreaksAndDuplicates value="False" />
+              <RemoveLeadingAndTrailingWhitespace value="True" />
+              <RemoveAllWhitespaces value="False" />
+              <RemoveHTMLTags value="False" />
+              <RemoveInvisibleCharacters value="False" />
+              <Fields>
+                <Field value="ID_CLIENTE" selected="False" />
+                <Field value="CLIENTE" selected="False" />
+                <Field value="ENDERECO" selected="False" />
+                <Field value="SEGMENTO" selected="False" />
+                <Field value="ENDERECO1" selected="True" />
+                <Field value="ENDERECO2" selected="True" />
+                <Field value="ENDERECO3" selected="True" />
+                <Field value="*Unknown" selected="False" />
+              </Fields>
+              <RemoveLetters value="False" />
+              <RemoveNumbers value="False" />
+              <RemovePunctuation value="False" />
+              <Letters value="" />
+              <Numbers value="" />
+              <Punctuations value="" />
+              <Exceptions value="" />
+              <Checkbox_ReplaceStringColumns value="False" />
+              <Checkbox_ReplaceNumericColumns value="False" />
+              <radioButton_ReplaceNullwithBlanks value="True" />
+              <radioButton_ReplaceBlankswithNulls value="False" />
+              <radioButton_ReplaceNullwithZero value="True" />
+              <radioButton_ReplaceZerowithNulls value="False" />
+              <ReplaceWithBlanks value="False" />
+              <ReplaceWithZero value="False" />
+              <CheckBox_ModifyCase value="False" />
+              <ModifyCase value="none" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDataCleanse" />
+        </Node>
+        <Node ToolID="14">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+            <Position x="930" y="102" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <TempFile>C:\Users\MAYKEH~1\AppData\Local\Temp\Alteryx\Engine_2764_731f27213b3b4497825fc1dd00ce4b8c_\Engine_2764_4dbb7c7ccd174fc89b36b5705ddaceb6~.yxdb</TempFile>
+              <TempFileDataProfiling />
+              <Layout>
+                <ViewMode>Single</ViewMode>
+                <ViewSize value="100" />
+                <View1>
+                  <DefaultTab>Perfil</DefaultTab>
+                  <Hints>
+                    <Table />
+                  </Hints>
+                </View1>
+                <View2 />
+              </Layout>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+        </Node>
+        <Node ToolID="15">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+            <Position x="834" y="102" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="ID_CLIENTE" selected="True" rename="cod_cliente" />
+                <SelectField field="CLIENTE" selected="True" rename="nome_cliente" />
+                <SelectField field="SEGMENTO" selected="True" rename="segmento" size="50" />
+                <SelectField field="ENDERECO2" selected="True" rename="cidade" size="50" />
+                <SelectField field="ENDERECO3" selected="True" rename="sigla_estado" size="2" />
+                <SelectField field="*Unknown" selected="False" />
+              </SelectFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+        </Node>
+        <Node ToolID="16">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+            <Position x="438" y="222" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Passwords />
+              <File OutputFileName="" RecordLimit="" SearchSubDirs="False" FileFormat="37">C:\Users\Mayke Honorato Mazon\Documents\Curso\Altery automação e analise de processos de dados\Alteryx_Download\Alteryx_Download\DATA\REGIOES_DOS_ESTADOS.xml</File>
+              <FormatSpecificOptions>
+                <ParseRoot>False</ParseRoot>
+                <OuterXML>False</OuterXML>
+                <IgnoreErrors>False</IgnoreErrors>
+                <XmlElement />
+                <ChildValues>True</ChildValues>
+              </FormatSpecificOptions>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>REGIOES_DOS_ESTADOS.xml</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <Dependencies>
+              <Implicit />
+            </Dependencies>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="estado" size="1" source="File: C:\Users\Mayke Honorato Mazon\Documents\Curso\Altery automação e analise de processos de dados\Alteryx_Download\Alteryx_Download\DATA\REGIOES_DOS_ESTADOS.xml" type="V_String" />
+                <Field name="Sigla" size="2" source="File: C:\Users\Mayke Honorato Mazon\Documents\Curso\Altery automação e analise de processos de dados\Alteryx_Download\Alteryx_Download\DATA\REGIOES_DOS_ESTADOS.xml" type="V_String" />
+                <Field name="Nome" size="18" source="File: C:\Users\Mayke Honorato Mazon\Documents\Curso\Altery automação e analise de processos de dados\Alteryx_Download\Alteryx_Download\DATA\REGIOES_DOS_ESTADOS.xml" type="V_String" />
+                <Field name="Regiao" size="12" source="File: C:\Users\Mayke Honorato Mazon\Documents\Curso\Altery automação e analise de processos de dados\Alteryx_Download\Alteryx_Download\DATA\REGIOES_DOS_ESTADOS.xml" type="V_String" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+        </Node>
+        <Node ToolID="17">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+            <Position x="618" y="270" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <TempFile>C:\Users\MAYKEH~1\AppData\Local\Temp\Alteryx\Engine_2764_731f27213b3b4497825fc1dd00ce4b8c_\Engine_2764_519f09329b8849ddbec71b7dd63d1c67~.yxdb</TempFile>
+              <TempFileDataProfiling />
+              <Layout>
+                <ViewMode>Single</ViewMode>
+                <ViewSize value="100" />
+                <View1>
+                  <DefaultTab>Perfil</DefaultTab>
+                  <Hints>
+                    <Table />
+                  </Hints>
+                </View1>
+                <View2 />
+              </Layout>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+        </Node>
+        <Node ToolID="18">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+            <Position x="558" y="222" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Sigla" selected="True" rename="sigla_estado " />
+                <SelectField field="Nome" selected="True" rename="nome_estado" size="50" />
+                <SelectField field="Regiao" selected="True" rename="regiao" size="50" />
+                <SelectField field="*Unknown" selected="False" />
+              </SelectFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+        </Node>
+        <Node ToolID="19">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+            <Position x="678" y="210" />
+          </GuiSettings>
+          <Properties>
+            <Configuration joinByRecordPos="False">
+              <JoinInfo connection="Left">
+                <Field field="sigla_estado" />
+              </JoinInfo>
+              <JoinInfo connection="Right">
+                <Field field="sigla_estado " />
+              </JoinInfo>
+              <SelectConfiguration>
+                <Configuration outputConnection="Join">
+                  <OrderChanged value="False" />
+                  <CommaDecimal value="False" />
+                  <SelectFields>
+                    <SelectField field="Left_cod_cliente" selected="True" input="Left_" />
+                    <SelectField field="Left_nome_cliente" selected="True" input="Left_" />
+                    <SelectField field="Left_segmento" selected="True" input="Left_" />
+                    <SelectField field="Left_cidade" selected="True" input="Left_" />
+                    <SelectField field="Right_sigla_estado " selected="True" input="Right_" />
+                    <SelectField field="Right_nome_estado" selected="True" input="Right_" />
+                    <SelectField field="Right_regiao" selected="True" input="Right_" />
+                    <SelectField field="*Unknown" selected="False" />
+                  </SelectFields>
+                </Configuration>
+              </SelectConfiguration>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+        </Node>
+        <Node ToolID="20">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+            <Position x="738" y="270" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <TempFile>C:\Users\MAYKEH~1\AppData\Local\Temp\Alteryx\Engine_2764_731f27213b3b4497825fc1dd00ce4b8c_\Engine_2764_0c4da356c1b146fbbe65be6ca458329d~.yxdb</TempFile>
+              <TempFileDataProfiling />
+              <Layout>
+                <ViewMode>Single</ViewMode>
+                <ViewSize value="100" />
+                <View1>
+                  <DefaultTab>Perfil</DefaultTab>
+                  <Hints>
+                    <Table />
+                  </Hints>
+                </View1>
+                <View2 />
+              </Layout>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+        </Node>
+        <Node ToolID="21">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+            <Position x="834" y="186" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <FormulaFields>
+                <FormulaField expression="&quot;xx&quot;" field="sigla_estado" size="2" type="V_String" enabled="true" />
+                <FormulaField expression="&quot;Estado não definido&quot;" field="nome_estado" size="50" type="V_WString" enabled="true" />
+                <FormulaField expression="&quot;Estado não definido&quot;" field="regiao" size="50" type="V_WString" enabled="true" />
+              </FormulaFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>sigla_estado = "xx"
+nome_estado = "Estado não definido"
+regiao = "Estado não def...</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+        </Node>
+        <Node ToolID="22">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+            <Position x="930" y="186" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <TempFile>C:\Users\MAYKEH~1\AppData\Local\Temp\Alteryx\Engine_2764_731f27213b3b4497825fc1dd00ce4b8c_\Engine_2764_971388c8665f498992fb22245612d6d9~.yxdb</TempFile>
+              <TempFileDataProfiling />
+              <Layout>
+                <ViewMode>Single</ViewMode>
+                <ViewSize value="100" />
+                <View1>
+                  <DefaultTab>Perfil</DefaultTab>
+                  <Hints>
+                    <Table />
+                  </Hints>
+                </View1>
+                <View2 />
+              </Layout>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+        </Node>
+      </ChildNodes>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxCtrlContainer" />
+    </Node>
+  </Nodes>
+  <Connections>
+    <Connection>
+      <Origin ToolID="2" Connection="Output" />
+      <Destination ToolID="3" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="2" Connection="Output" />
+      <Destination ToolID="4" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="4" Connection="Output" />
+      <Destination ToolID="5" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="4" Connection="Output" />
+      <Destination ToolID="7" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="9" Connection="Output" />
+      <Destination ToolID="10" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="10" Connection="Output" />
+      <Destination ToolID="12" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="12" Connection="Output" />
+      <Destination ToolID="13" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="13" Connection="Output" />
+      <Destination ToolID="15" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="15" Connection="Output" />
+      <Destination ToolID="19" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="18" Connection="Output" />
+      <Destination ToolID="19" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="15" Connection="Output" />
+      <Destination ToolID="14" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="16" Connection="Output" />
+      <Destination ToolID="18" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="18" Connection="Output" />
+      <Destination ToolID="17" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="19" Connection="Join" />
+      <Destination ToolID="20" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="19" Connection="Left" />
+      <Destination ToolID="21" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="21" Connection="Output" />
+      <Destination ToolID="22" Connection="Input" />
+    </Connection>
+  </Connections>
+  <Properties>
+    <Memory default="True" />
+    <GlobalRecordLimit value="0" />
+    <TempFiles default="True" />
+    <Annotation on="False" includeToolName="False" />
+    <ConvErrorLimit value="10" />
+    <ConvErrorLimit_Stop value="False" />
+    <CancelOnError value="False" />
+    <DisableBrowse value="False" />
+    <EnablePerformanceProfiling value="False" />
+    <RunWithE2 value="True" />
+    <DefaultTZ value="Local" />
+    <PredictiveToolsCodePage value="1252" />
+    <DisableAllOutput value="False" />
+    <ShowAllMacroMessages value="False" />
+    <ShowConnectionStatusIsOn value="True" />
+    <ShowConnectionStatusOnlyWhenRunning value="True" />
+    <ZoomLevel value="0" />
+    <LayoutType>Horizontal</LayoutType>
+    <IsTemplate value="False" />
+    <MetaInfo>
+      <NameIsFileName value="True" />
+      <Name>Carga cliente.2</Name>
+      <Description />
+      <RootToolName />
+      <ToolVersion />
+      <ToolInDb value="False" />
+      <CategoryName />
+      <SearchTags />
+      <Author />
+      <Company />
+      <Copyright />
+      <DescriptionLink actual="" displayed="" />
+      <Example>
+        <Description />
+        <File />
+      </Example>
+      <WorkflowId value="6258f985-4395-4125-b95c-fe7be207aa55" />
+      <Telemetry>
+        <PreviousWorkflowId value="ff5d3f4f-cb40-4b2b-82ed-67a59669bdf4" />
+        <OriginWorkflowId value="c51a4213-0e0a-413b-87c9-874680cebec3" />
+      </Telemetry>
+      <PlatformWorkflowId value="" />
+    </MetaInfo>
+    <Events>
+      <Enabled value="True" />
+    </Events>
+  </Properties>
+</AlteryxDocument>
